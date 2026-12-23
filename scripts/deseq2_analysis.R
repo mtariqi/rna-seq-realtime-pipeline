@@ -1,4 +1,12 @@
 #!/usr/bin/env Rscript
+# ==============================================================================
+# Project     : rna-seq-realtime-pipeline
+# File        : scripts/deseq2_analysis.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 args <- commandArgs(trailingOnly = TRUE)
 
 if(length(args) < 2) {

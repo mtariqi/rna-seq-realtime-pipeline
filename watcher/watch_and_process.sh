@@ -1,9 +1,12 @@
 #!/usr/bin/env bash
-# ==========================================================
-#  Real-time RNA-seq Watcher
-#  Author: MD Tariqul Islam (Tariq)
-#  GitHub: https://github.com/mtariqi/rna-seq-realtime-pipeline
-# ==========================================================
+# ==============================================================================
+# Project     : rna-seq-realtime-pipeline
+# File        : watcher/watch_and_process.sh
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 #  Description:
 #   Continuously watches a directory for new FASTQ/FASTQ.GZ files
 #   and triggers the Nextflow pipeline automatically when

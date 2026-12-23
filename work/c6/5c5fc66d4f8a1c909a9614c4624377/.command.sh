@@ -1,4 +1,12 @@
 #!/bin/bash -ue
+# ==============================================================================
+# Project     : rna-seq-realtime-pipeline
+# File        : work/c6/5c5fc66d4f8a1c909a9614c4624377/.command.sh
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Create HISAT2 index if not exists
 if [ ! -f "genome.fa.1.ht2" ]; then
     echo "Building HISAT2 index..."
